@@ -6,14 +6,14 @@
 class Buildergate < Formula
   desc "Web workspace for running many terminal sessions and coding agents in parallel"
   homepage "https://github.com/Snoworca/BuilderGate"
-  url "https://github.com/Snoworca/BuilderGate/releases/download/v0.11.31/BuilderGate-macos-arm64-0.11.31.zip"
-  sha256 "e3cbf913cb16f8707c7335d878469e40598e59f992f3e544b8f2d3f48fa99b18"
+  url "https://github.com/Snoworca/BuilderGate/releases/download/v0.11.32/BuilderGate-macos-arm64-0.11.32.zip"
+  sha256 "d211cbcd87445a7620117404fcd33532ba643b84699e366df94fd4c769a5f69e"
 
   depends_on arch: :arm64
   depends_on :macos
 
   def install
-    libexec.install "buildergate", "web", "shell-integration", "config.json5"
+    libexec.install "buildergate", "bg-wg", "web", "shell-integration", "config.json5"
     (bin/"buildergate").write_env_script libexec/"buildergate",
       BUILDERGATE_ROOT:                   var/"buildergate",
       BUILDERGATE_WEB_ROOT:               libexec/"web",
