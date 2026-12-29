@@ -6,8 +6,8 @@
 class Buildergate < Formula
   desc "Web workspace for running many terminal sessions and coding agents in parallel"
   homepage "https://github.com/Snoworca/BuilderGate"
-  url "https://github.com/Snoworca/BuilderGate/releases/download/v0.18.1/BuilderGate-macos-arm64-0.18.1.zip"
-  sha256 "c9b2845ad62619635bff0c7ffea25b0a9a4680bfb839438f6191b25dff81a298"
+  url "https://github.com/Snoworca/BuilderGate/releases/download/v0.18.2/BuilderGate-macos-arm64-0.18.2.zip"
+  sha256 "62d9981241bed42abaf0f647c835dd928b2162a08b4379ee3d8a1a1d3a9e46bf"
 
   depends_on arch: :arm64
   depends_on :macos
